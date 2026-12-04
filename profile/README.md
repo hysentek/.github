@@ -1,0 +1,94 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hysentek/.github/main/assets/banner-dark.png">
+  <img alt="HYSENTEK" src="https://raw.githubusercontent.com/hysentek/.github/main/assets/banner-light.png">
+</picture>
+
+<div align="center">
+
+### The operating layer for the AI-native enterprise.
+
+<sub>Est. 2026 · Vietnam · building in the open wherever we can</sub>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
+
+</div>
+
+---
+
+## Mission
+
+Make an organisation's intelligence **executable**.
+
+We build the layer where people, software and AI agents operate as a single system —
+fast enough to matter in a market that re-prices itself every quarter, disciplined
+enough that the result can be defended line by line.
+
+## Vision
+
+A world where every company runs on agents it can actually trust.
+
+Where a claim without a source does not ship, where no machine acts without a named
+human behind it, and where results are *proven* rather than asserted. We are not
+interested in demos that impress for a week. We are interested in systems that keep
+working when nobody is watching.
+
+## What we do
+
+| Capability | In one line |
+|:--|:--|
+| **Frontier systems** | Agent infrastructure and orchestration for companies that intend to run on it, not experiment with it. |
+| **Machine-readable brands** | We make a business legible to AI engines — measured, diagnosed, then fixed with auditable work. |
+| **Real-world automation** | Automation that executes on the systems a business already runs on, with safety limits enforced in code. |
+| **Product engineering** | End-to-end delivery: architecture, interface, infrastructure, and the boring parts that decide whether it survives. |
+| **Design systems** | Identity and interface systems built to be used by a hundred people, not admired by ten. |
+
+## How we operate
+
+- **Evidence is the currency.** If it cannot be traced, cited and re-checked, it is not a result.
+- **Human authority is architectural.** Approval gates are not process theatre — they are part of the system.
+- **Small surfaces, serious depth.** Boring foundations, typed end to end, so ambition lives in the product and not in the plumbing.
+- **Ship weekly, in public where we can.** Momentum compounds; so does trust.
+- **Craft is strategy.** The last five percent is the part customers actually feel.
+
+## Selected public work
+
+| Repository | What it is |
+|:--|:--|
+| [`cf-agent-bus`](https://github.com/hysentek/cf-agent-bus) | Self-hosted message bus for AI agents on Cloudflare Workers, D1 and Durable Objects. |
+| [`branding-kit`](https://github.com/hysentek/branding-kit) | Our identity as a versioned repository: logo lockups, palette, typography, guidelines, templates. |
+| [`hysen-dsh-branding`](https://github.com/hysentek/hysen-dsh-branding) | White-label identity layer for the DeepSeek Harness web app. |
+
+## Work with us
+
+We take on a small number of engagements where the problem is genuinely hard and the
+owner intends to ship. Open an issue or a discussion on any repository above — we answer
+in the open.
+
+---
+
+## Tiếng Việt
+
+### Sứ mệnh
+
+Biến trí tuệ của một tổ chức thành thứ **có thể thực thi**.
+
+Chúng tôi xây lớp hạ tầng nơi con người, phần mềm và AI agent vận hành như một hệ thống
+duy nhất — đủ nhanh để theo kịp một thị trường định giá lại mỗi quý, và đủ kỷ luật để
+từng kết quả có thể bảo vệ đến từng dòng.
+
+### Tầm nhìn
+
+Một thế giới nơi mọi doanh nghiệp chạy trên những agent đáng tin thật sự: không có phát
+ngôn nào thiếu nguồn, không có hành động nào thiếu người chịu trách nhiệm, và kết quả được
+**chứng minh** chứ không chỉ được tuyên bố.
+
+### Cách chúng tôi làm
+
+Bằng chứng là đồng tiền. Quyền quyết định của con người là một phần của kiến trúc, không
+phải thủ tục. Nền móng đơn giản, chiều sâu nghiêm túc, và bàn giao mỗi tuần. Bộ nhận diện
+thương hiệu nằm ở [`branding-kit`](https://github.com/hysentek/branding-kit).
+
+<div align="center"><sub>HYSENTEK · Vietnam</sub></div>
