@@ -53,6 +53,18 @@ working when nobody is watching.
 - **Ship weekly, in public where we can.** Momentum compounds; so does trust.
 - **Craft is strategy.** The last five percent is the part customers actually feel.
 
+## Current work
+
+**HousePlaner** — a "proposal package before the deposit" platform for Vietnamese
+builders: a contractor captures the house on a tablet and, in minutes, hands the
+homeowner a 3D block, floor plan with furnishing, a priced quotation, AI-labelled
+facade renders, a Zalo microsite, a PDF offer and a VietQR deposit QR — all as an
+idea proposal, not a permit or construction record. The pipeline (geometry compiler,
+scene compilation to GLB, quotation ledger, cost governance, Zalo webview, VietQR
+payments) runs end-to-end on a staging environment with evidence recorded per issue.
+Current blockers are owner-supplied inputs (bank account for QR, image-model key,
+LLM key), not engine work.
+
 ## Selected public work
 
 | Repository | What it is |
