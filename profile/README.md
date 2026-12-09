@@ -65,6 +65,19 @@ payments) runs end-to-end on a staging environment with evidence recorded per is
 Current blockers are owner-supplied inputs (bank account for QR, image-model key,
 LLM key), not engine work.
 
+**Lang Son Travel Map** — a province-wide travel platform for Lạng Sơn (Vietnam): a
+public destination catalogue (places, festivals, specialities, services, routes) served
+as server-rendered pages, a booking layer for hotels/restaurants/coach operators with
+server-authoritative pricing, and a Vietnamese-first admin console for the content,
+data-quality and moderation work behind it. The production stack is a typed API
+(Hono + Postgres/PostGIS) behind an edge worker, a React admin SPA, and a data pipeline
+that keeps imported records verifiable against their sources. Recent work: a full admin
+UX audit and rebuild (navigation, list patterns, mobile, loading states and a ~60%
+reduction in the JavaScript loaded by the heaviest console screens), booking correctness
+(multi-night hotel pricing, timezone-aware coach cut-offs), an anonymous private
+feedback channel with encrypted-at-rest photos, and guard tests that keep every
+administrative route's permission matrix explicit.
+
 ## Selected public work
 
 | Repository | What it is |
@@ -96,6 +109,17 @@ từng kết quả có thể bảo vệ đến từng dòng.
 Một thế giới nơi mọi doanh nghiệp chạy trên những agent đáng tin thật sự: không có phát
 ngôn nào thiếu nguồn, không có hành động nào thiếu người chịu trách nhiệm, và kết quả được
 **chứng minh** chứ không chỉ được tuyên bố.
+
+### Công việc hiện tại
+
+**Lang Son Travel Map** — nền tảng du lịch cấp tỉnh cho Lạng Sơn: danh mục điểm đến,
+lễ hội, đặc sản, dịch vụ và tuyến đường được render phía máy chủ; lớp đặt chỗ cho khách
+sạn/nhà hàng/nhà xe với giá do máy chủ quyết định; và bảng quản trị tiếng Việt cho công
+việc nội dung, chất lượng dữ liệu và kiểm duyệt. Gần đây: rà soát và làm lại toàn bộ UX
+quản trị (điều hướng, mẫu danh sách, mobile, trạng thái tải, giảm ~60% JavaScript ở các
+màn nặng nhất), sửa đúng nghiệp vụ đặt chỗ (giá phòng nhiều đêm, hạn chót chuyến xe theo
+múi giờ), kênh phản ánh riêng ẩn danh với ảnh mã hoá khi lưu, và các test canh giữ ma
+trận quyền của mọi tuyến quản trị.
 
 ### Cách chúng tôi làm
 
