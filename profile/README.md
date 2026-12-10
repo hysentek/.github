@@ -82,7 +82,11 @@ background job that releases expired inventory holds), booking correctness
 AI trip planning that now honours the real departure province, and guard tests that keep
 route permissions, error envelopes, OpenAPI docs and no-external-image policy explicit.
 Catalogue payloads dropped ~90% via a card projection, and every image now lives in
-self-hosted object storage.
+self-hosted object storage. Latest: rejection reasons now travel end-to-end (record →
+audit trail → customer email), the dashboard roll-up answers in ~0.15 s instead of ~1.4 s
+while the two heaviest admin payloads shrank by ~90%, admin CORS no longer advertises
+cross-origin reads on session endpoints, and a hand-off playbook with in-place editors
+lets the content team close the remaining data gaps without a developer.
 
 ## Selected public work
 
