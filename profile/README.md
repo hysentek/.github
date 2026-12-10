@@ -55,6 +55,8 @@ working when nobody is watching.
 
 ## Current work
 
+**Cyber Security Center of Lạng Sơn Province** — a command platform for the provincial police (PA05): a shield of SOCs, online-fraud response (report intake → AI-assisted technique classification → campaigns → freeze requests), an entity graph, cyberspace monitoring and a 3×6 video wall. The current phase is a three-week MVP (walking skeleton first, full demo on 25/12/2026) built as a real core with simulated input data: sim → Kafka → normalize → PostgreSQL/PostGIS → api → wall, three-level authorisation (Keycloak + OpenFGA), an append-only audit trail for user actions, and an on-prem stack that runs air-gapped. Status: the walking skeleton runs end-to-end on a real Kafka/PostGIS stack (10,000 simulated reports processed with p95 ≈ 7 ms), 8 of the 23 first-batch issues are merged, and a local gate replaces GitHub Actions as the single quality gate.
+
 **HousePlaner** — a "proposal package before the deposit" platform for Vietnamese
 builders: a contractor captures the house on a tablet and, in minutes, hands the
 homeowner a 3D block, floor plan with furnishing, a priced quotation, AI-labelled
@@ -124,6 +126,8 @@ ngôn nào thiếu nguồn, không có hành động nào thiếu người chị
 **chứng minh** chứ không chỉ được tuyên bố.
 
 ### Công việc hiện tại
+
+**Trung tâm An ninh mạng tỉnh Lạng Sơn** — nền tảng chỉ huy cho Công an tỉnh (PA05): lá chắn số (SOC of SOCs), chống lừa đảo trực tuyến (tiếp nhận tin báo → phân loại thủ đoạn bằng AI → chiến dịch → đề nghị tạm dừng), đồ thị đối tượng, không gian mạng và video wall 3×6. Giai đoạn hiện tại: MVP ba tuần (walking skeleton trước, demo đầy đủ 25/12/2026) theo nguyên tắc lõi thật, dữ liệu đầu vào mô phỏng: sim → Kafka → normalize → PostgreSQL/PostGIS → api → wall; phân quyền ba cấp (Keycloak + OpenFGA); audit không sửa được cho thao tác người dùng; hạ tầng tại chỗ chạy được air-gapped. Trạng thái: walking skeleton đã chạy trọn đường trên Kafka và PostGIS thật (10.000 tin báo mô phỏng, p95 ≈ 7 ms); đã merge 8 trên 23 issue của đợt 1; gate local thay GitHub Actions làm cổng chất lượng duy nhất.
 
 **Lang Son Travel Map** — nền tảng du lịch cấp tỉnh cho Lạng Sơn: danh mục điểm đến,
 lễ hội, đặc sản, dịch vụ và tuyến đường được render phía máy chủ; lớp đặt chỗ cho khách
