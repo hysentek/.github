@@ -91,7 +91,8 @@ cross-origin reads on session endpoints, and a hand-off playbook with in-place e
 lets the content team close the remaining data gaps without a developer, plus a
 command palette that searches bookings, places, services and customers in one request,
 a data-health hub that scores every content type against a threshold, and server-side CSV
-exports (BOM-safe, injection-guarded, ISO dates) for all nine admin datasets.
+exports (BOM-safe, injection-guarded, ISO dates) for every admin dataset, including the
+data-quality scoreboard itself.
 
 ## Selected public work
 
@@ -148,7 +149,8 @@ nhất giảm ~90%, CORS của API không còn quảng cáo đọc chéo trên e
 một playbook bàn giao kèm công cụ sửa tại chỗ giúp đội nội dung tự đóng các lỗ hổng dữ
 liệu còn lại mà không cần tới lập trình viên, cùng bảng lệnh tìm nhanh đơn/điểm/dịch vụ/khách
 (chỉ một truy vấn), một trung tâm sức khoẻ dữ liệu chấm điểm từng loại nội dung theo ngưỡng, và xuất CSV phía
-máy chủ (an toàn BOM, chặn CSV injection, ngày ISO) cho cả chín bộ dữ liệu quản trị.
+máy chủ (an toàn BOM, chặn CSV injection, ngày ISO) cho mọi bộ dữ liệu quản trị, kể cả chính bảng điểm
+chất lượng dữ liệu.
 
 ### Cách chúng tôi làm
 
