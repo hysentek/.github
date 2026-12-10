@@ -71,12 +71,18 @@ as server-rendered pages, a booking layer for hotels/restaurants/coach operators
 server-authoritative pricing, and a Vietnamese-first admin console for the content,
 data-quality and moderation work behind it. The production stack is a typed API
 (Hono + Postgres/PostGIS) behind an edge worker, a React admin SPA, and a data pipeline
-that keeps imported records verifiable against their sources. Recent work: a full admin
-UX audit and rebuild (navigation, list patterns, mobile, loading states and a ~60%
-reduction in the JavaScript loaded by the heaviest console screens), booking correctness
-(multi-night hotel pricing, timezone-aware coach cut-offs), an anonymous private
-feedback channel with encrypted-at-rest photos, and guard tests that keep every
-administrative route's permission matrix explicit.
+that keeps imported records verifiable against their sources. Recent work: an admin UX
+audit and rebuild (navigation, list patterns, mobile, loading states, a ~60% cut in the
+JavaScript of the heaviest screens, and one shared date/money/number formatter with the
+locale fixed to Asia/Ho_Chi_Minh), an admin i18n pass over every screen and component,
+operations tooling built into the console (data-quality board that deep-links into a
+filtered list, import-run inspector, audit-log search, an operational-health panel and a
+background job that releases expired inventory holds), booking correctness
+(multi-night hotel pricing, timezone-aware coach cut-offs, cancellation audit trail),
+AI trip planning that now honours the real departure province, and guard tests that keep
+route permissions, error envelopes, OpenAPI docs and no-external-image policy explicit.
+Catalogue payloads dropped ~90% via a card projection, and every image now lives in
+self-hosted object storage.
 
 ## Selected public work
 
@@ -115,11 +121,16 @@ ngôn nào thiếu nguồn, không có hành động nào thiếu người chị
 **Lang Son Travel Map** — nền tảng du lịch cấp tỉnh cho Lạng Sơn: danh mục điểm đến,
 lễ hội, đặc sản, dịch vụ và tuyến đường được render phía máy chủ; lớp đặt chỗ cho khách
 sạn/nhà hàng/nhà xe với giá do máy chủ quyết định; và bảng quản trị tiếng Việt cho công
-việc nội dung, chất lượng dữ liệu và kiểm duyệt. Gần đây: rà soát và làm lại toàn bộ UX
-quản trị (điều hướng, mẫu danh sách, mobile, trạng thái tải, giảm ~60% JavaScript ở các
-màn nặng nhất), sửa đúng nghiệp vụ đặt chỗ (giá phòng nhiều đêm, hạn chót chuyến xe theo
-múi giờ), kênh phản ánh riêng ẩn danh với ảnh mã hoá khi lưu, và các test canh giữ ma
-trận quyền của mọi tuyến quản trị.
+việc nội dung, chất lượng dữ liệu và kiểm duyệt. Gần đây: rà soát và làm lại UX quản trị
+(điều hướng, mẫu danh sách, mobile, trạng thái tải, giảm ~60% JavaScript ở các màn nặng
+nhất, và một bộ định dạng ngày/tiền/số dùng chung với múi giờ cố định Asia/Ho_Chi_Minh),
+Việt hoá toàn bộ màn hình và component quản trị, bộ công cụ vận hành ngay trong console
+(bảng chất lượng dữ liệu mở thẳng danh sách đã lọc, xem chi tiết lượt import, tra nhật ký
+thao tác, khối sức khoẻ vận hành và job nền tự nhả tồn kho hết hạn), sửa đúng nghiệp vụ
+đặt chỗ (giá phòng nhiều đêm, hạn chót chuyến xe theo múi giờ, có vết audit khi khách
+huỷ), trợ lý lập lịch trình AI nay ghi đúng tỉnh xuất phát, cùng các test canh giữ ma trận
+quyền, envelope lỗi, tài liệu OpenAPI và chính sách không dùng ảnh ngoài. Payload danh
+mục giảm ~90% nhờ chế độ rút gọn, và toàn bộ ảnh đã được đưa về kho tự vận hành.
 
 ### Cách chúng tôi làm
 
