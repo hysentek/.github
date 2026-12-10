@@ -134,7 +134,12 @@ thao tác, khối sức khoẻ vận hành và job nền tự nhả tồn kho h�
 đặt chỗ (giá phòng nhiều đêm, hạn chót chuyến xe theo múi giờ, có vết audit khi khách
 huỷ), trợ lý lập lịch trình AI nay ghi đúng tỉnh xuất phát, cùng các test canh giữ ma trận
 quyền, envelope lỗi, tài liệu OpenAPI và chính sách không dùng ảnh ngoài. Payload danh
-mục giảm ~90% nhờ chế độ rút gọn, và toàn bộ ảnh đã được đưa về kho tự vận hành.
+mục giảm ~90% nhờ chế độ rút gọn, và toàn bộ ảnh đã được đưa về kho tự vận hành. Mới
+nhất: lý do từ chối đơn nay đi trọn luồng (bản ghi → nhật ký thao tác → email khách), bảng
+tổng quan trả lời trong ~0,15 giây thay vì ~1,4 giây trong khi hai payload quản trị nặng
+nhất giảm ~90%, CORS của API không còn quảng cáo đọc chéo trên endpoint dùng phiên, và
+một playbook bàn giao kèm công cụ sửa tại chỗ giúp đội nội dung tự đóng các lỗ hổng dữ
+liệu còn lại mà không cần tới lập trình viên.
 
 ### Cách chúng tôi làm
 
