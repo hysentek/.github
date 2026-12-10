@@ -89,9 +89,9 @@ audit trail → customer email), the dashboard roll-up answers in ~0.15 s instea
 while the two heaviest admin payloads shrank by ~90%, admin CORS no longer advertises
 cross-origin reads on session endpoints, and a hand-off playbook with in-place editors
 lets the content team close the remaining data gaps without a developer, plus a
-command palette that searches bookings, places, services and customers in one request
-and server-side CSV exports (BOM-safe, injection-guarded) for the three largest admin
-tables.
+command palette that searches bookings, places, services and customers in one request,
+a data-health hub that scores every content type against a threshold, and server-side CSV
+exports (BOM-safe, injection-guarded, ISO dates) for all nine admin datasets.
 
 ## Selected public work
 
@@ -147,7 +147,8 @@ tổng quan trả lời trong ~0,15 giây thay vì ~1,4 giây trong khi hai payl
 nhất giảm ~90%, CORS của API không còn quảng cáo đọc chéo trên endpoint dùng phiên, và
 một playbook bàn giao kèm công cụ sửa tại chỗ giúp đội nội dung tự đóng các lỗ hổng dữ
 liệu còn lại mà không cần tới lập trình viên, cùng bảng lệnh tìm nhanh đơn/điểm/dịch vụ/khách
-(chỉ một truy vấn) và xuất CSV phía máy chủ (an toàn BOM, chặn CSV injection) cho ba bảng quản trị lớn nhất.
+(chỉ một truy vấn), một trung tâm sức khoẻ dữ liệu chấm điểm từng loại nội dung theo ngưỡng, và xuất CSV phía
+máy chủ (an toàn BOM, chặn CSV injection, ngày ISO) cho cả chín bộ dữ liệu quản trị.
 
 ### Cách chúng tôi làm
 
