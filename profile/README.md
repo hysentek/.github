@@ -69,7 +69,8 @@ LLM key), not engine work.
 
 **Lang Son Travel Map** — a province-wide travel platform for Lạng Sơn (Vietnam): a
 public destination catalogue (places, festivals, specialities, services, routes) served
-as server-rendered pages, a booking layer for hotels/restaurants/coach operators with
+as server-rendered pages (its Next.js front end now lives in a **separate repository**),
+a booking layer for hotels/restaurants/coach operators with
 server-authoritative pricing, and a Vietnamese-first admin console for the content,
 data-quality and moderation work behind it. The production stack is a typed API
 (Hono + Postgres/PostGIS) behind an edge worker, a React admin SPA, and a data pipeline
@@ -131,7 +132,8 @@ ngôn nào thiếu nguồn, không có hành động nào thiếu người chị
 **Trung tâm An ninh mạng tỉnh Lạng Sơn** — nền tảng chỉ huy cho Công an tỉnh (PA05): lá chắn số (SOC of SOCs), chống lừa đảo trực tuyến (tiếp nhận tin báo → phân loại thủ đoạn bằng AI → chiến dịch → đề nghị tạm dừng), đồ thị đối tượng, không gian mạng và video wall 3×6. Giai đoạn hiện tại: MVP ba tuần (walking skeleton trước, demo đầy đủ 25/12/2026) theo nguyên tắc lõi thật, dữ liệu đầu vào mô phỏng: sim → Kafka → normalize → PostgreSQL/PostGIS → api → wall; phân quyền ba cấp (Keycloak + OpenFGA); audit không sửa được cho thao tác người dùng; hạ tầng tại chỗ chạy được air-gapped. Trạng thái: walking skeleton đã chạy trọn đường trên Kafka và PostGIS thật (10.000 tin báo mô phỏng, p95 ≈ 7 ms); đã merge 8 trên 23 issue của đợt 1; gate local thay GitHub Actions làm cổng chất lượng duy nhất.
 
 **Lang Son Travel Map** — nền tảng du lịch cấp tỉnh cho Lạng Sơn: danh mục điểm đến,
-lễ hội, đặc sản, dịch vụ và tuyến đường được render phía máy chủ; lớp đặt chỗ cho khách
+lễ hội, đặc sản, dịch vụ và tuyến đường được render phía máy chủ (giao diện Next.js nay
+nằm ở **repo riêng**); lớp đặt chỗ cho khách
 sạn/nhà hàng/nhà xe với giá do máy chủ quyết định; và bảng quản trị tiếng Việt cho công
 việc nội dung, chất lượng dữ liệu và kiểm duyệt. Gần đây: rà soát và làm lại UX quản trị
 (điều hướng, mẫu danh sách, mobile, trạng thái tải, giảm ~60% JavaScript ở các màn nặng
