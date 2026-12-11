@@ -93,7 +93,11 @@ lets the content team close the remaining data gaps without a developer, plus a
 command palette that searches bookings, places, services and customers in one request,
 a data-health hub that scores every content type against a threshold, and server-side CSV
 exports (BOM-safe, injection-guarded, ISO dates) for every admin dataset, including the
-data-quality scoreboard itself.
+data-quality scoreboard itself. Latest: a full **admin UX audit closed** (10 findings — navigation,
+mobile lists as cards, inline labels in Vietnamese, safer role/token screens with self-lockout
+blocked), plus the operational layer to keep it honest: a **one-page on-call runbook**, a live
+check for the public site (now deployed from its own repo), and a **34-check visual QA** across
+17 admin pages in two viewports, with the map-tile origin added to a report-only CSP.
 
 ## Selected public work
 
@@ -152,7 +156,11 @@ một playbook bàn giao kèm công cụ sửa tại chỗ giúp đội nội du
 liệu còn lại mà không cần tới lập trình viên, cùng bảng lệnh tìm nhanh đơn/điểm/dịch vụ/khách
 (chỉ một truy vấn), một trung tâm sức khoẻ dữ liệu chấm điểm từng loại nội dung theo ngưỡng, và xuất CSV phía
 máy chủ (an toàn BOM, chặn CSV injection, ngày ISO) cho mọi bộ dữ liệu quản trị, kể cả chính bảng điểm
-chất lượng dữ liệu.
+chất lượng dữ liệu. Mới nhất: **đợt rà soát UX quản trị đã đóng** (10 phát hiện — điều hướng, danh sách
+trên điện thoại thành thẻ, nhãn tiếng Việt thay mã thô, màn vai trò/token an toàn hơn và chặn tự khoá
+chính mình), cùng lớp vận hành giữ cho nó trung thực: **runbook trực ca một trang**, kiểm tự động trang
+công khai (nay deploy từ repo riêng) và **QA trực quan 34 lượt kiểm** trên 17 trang quản trị với hai
+kích thước màn hình, kèm CSP chỉ báo cho phép origin tile bản đồ.
 
 ### Cách chúng tôi làm
 
