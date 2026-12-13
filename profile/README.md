@@ -45,6 +45,14 @@ working when nobody is watching.
 | **Product engineering** | End-to-end delivery: architecture, interface, infrastructure, and the boring parts that decide whether it survives. |
 | **Design systems** | Identity and interface systems built to be used by a hundred people, not admired by ten. |
 
+## In the open
+
+- **Lạng Sơn Travel Map · public MCP** — an MCP server anyone can point an AI assistant at, with no token:
+  `POST https://api.langsontravel.hysensi.ai/api/mcp/public`
+  · 18 read-only tools over published travel data (places, itineraries with stop times, festivals,
+  local specialties with prices, hotels and nightly room rates, coach trips and fares, travel guides).
+  Read-only by construction, rate-limited per client, and unpublished records are unreachable.
+
 ## How we operate
 
 - **Evidence is the currency.** If it cannot be traced, cited and re-checked, it is not a result.
